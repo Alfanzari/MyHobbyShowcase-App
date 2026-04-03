@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyHobbyShowcase</string>
+    <string name="add_figure">Tambah Figur</string>
+    <string name="figure_name">Nama Figur</string>
+    <string name="figure_series">Seri/Nomor</string>
+    <string name="save">Simpan</string>
+    <string name="error_empty">Data tidak boleh kosong</string>
+</resources>

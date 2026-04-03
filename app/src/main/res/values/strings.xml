@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">MyHobbyShowcase-App</string>
+    <string name="app_name">MyHobbyShowcase</string>
+    <string name="add_figure">Add Figure</string>
+    <string name="figure_name">Figure Name</string>
+    <string name="figure_series">Series/Number</string>
+    <string name="save">Save</string>
+    <string name="error_empty">Data cannot be empty</string>
 </resources>
